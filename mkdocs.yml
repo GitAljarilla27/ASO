@@ -1,0 +1,69 @@
+site_name: Administración de Sistemas Operativos
+theme:
+  name: material
+  language: es
+  palette:
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Cambiar a modo claro
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Cambiar a modo oscuro
+  features:
+    - navigation.path
+    - content.code.copy
+
+nav:
+  - Guía del módulo: index.md
+  - Calendario 2026/2027: calendario.md
+  - UD1-Shell Scripting:
+      - Linux:
+          - Fundamentos de GNU/Linux:
+              - Presentación: ud1/linux/fundamentos/presentacion.md
+              - Terminal y ayuda: ud1/linux/fundamentos/terminal.md
+              - Directorios y rutas: ud1/linux/fundamentos/directorios.md
+              - Gestión de archivos: ud1/linux/fundamentos/archivos.md
+              - Permisos básicos: ud1/linux/fundamentos/permisos.md
+              - Redirecciones y tuberías: ud1/linux/fundamentos/redirecciones.md
+              - Filtros de texto: ud1/linux/fundamentos/filtros.md
+              - Búsqueda de archivos: ud1/linux/fundamentos/busqueda.md
+              - Actividades de repaso: ud1/linux/fundamentos/repaso.md
+              - Examen mock Fundamentos: ud1/linux/fundamentos/mock.md
+          - Creación de Scripts: ud1/linux/scripts/creacion.md
+          - Variables: ud1/linux/scripts/variables.md
+          - Aritmetica: ud1/linux/scripts/aritmetica.md
+          - Comparadores: ud1/linux/scripts/comparadores.md
+          - Estructura IF: ud1/linux/scripts/if.md
+          - Operadores Binarios: ud1/linux/scripts/binarios.md
+          - Argumentos: ud1/linux/scripts/argumentos.md
+          - Esructura CASE: ud1/linux/scripts/case.md
+          - Esructura WHILE: ud1/linux/scripts/while.md
+          - Esructura FOR: ud1/linux/scripts/for.md
+          - Break y Continue: ud1/linux/scripts/break_continue.md
+          - Actividades: ud1/linux/scripts/actividades.md
+          - Actividades Scripts_refuerzo: ud1/linux/scripts/refuerzo.md
+      - Windows:
+          - Introducción: ud1/windows/intro.md
+          - Comandos: ud1/windows/comandos.md
+          - Manejo de Resultados: ud1/windows/resultados.md
+          - Sintaxis: ud1/windows/sintaxis.md
+          - Control de flujo: ud1/windows/flujo.md
+          - Vectores y funciones: ud1/windows/vectores.md
+  - UD2.Administración procesos y Servicios:
+      - Instalación en Windows: ud2/win.md
+  - UD3.Servicios de Directorio:
+      - Introducción a LDAP: ud3/ldap.md
+  - UD4.Integración de sistemas operativos en red:
+      - Teoria: ud4/teoria.md
+  - UD5.Automatización y mantenimiento GNU/Linux:
+      - Presentación y objetivos: ud5/intro.md
+  - UD6.Acceso y administración remota:
+      - Presentación y objetivos: ud6/intro.md
+  - UD7.Servidores de impresión:
+      - Presentación y objetivos: ud7/intro.md
